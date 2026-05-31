@@ -1,13 +1,13 @@
 namespace ClinicaApp
 {
-    // Expediente médico de un paciente (generado tras una consulta)
+
     public class Expediente
     {
         private string idExpediente;
         private string diagnostico;
         private string tratamiento;
         private DateTime fechaCreacion;
-        private string archivoPDF;   // Ruta donde se guarda el archivo
+        private string archivoPDF;  
 
         public Expediente(string diagnostico, string tratamiento)
         {
@@ -21,7 +21,7 @@ namespace ClinicaApp
             this.archivoPDF    = string.Empty;
         }
 
-        // Propiedades
+
         public string   IdExpediente  => idExpediente;
         public string   Diagnostico   => diagnostico;
         public string   Tratamiento   => tratamiento;
@@ -32,13 +32,13 @@ namespace ClinicaApp
             set { archivoPDF = value; }
         }
 
-        // Genera un resumen breve del expediente
+   
         public string GenerarResumen()
         {
             return $"[{idExpediente}] {fechaCreacion:dd/MM/yyyy} — Dx: {diagnostico} | Tx: {tratamiento}";
         }
 
-        // Guarda el expediente como archivo de texto
+
         public void GuardarArchivo(string rutaBase)
         {
             archivoPDF = Path.Combine(rutaBase, $"Expediente_{idExpediente}.txt");

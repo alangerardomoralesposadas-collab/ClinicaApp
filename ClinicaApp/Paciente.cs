@@ -1,6 +1,6 @@
 namespace ClinicaApp
 {
-    // Paciente hereda todo de Persona y agrega su propia lógica
+
     public class Paciente : Persona
     {
         private string idPaciente;
@@ -15,7 +15,6 @@ namespace ClinicaApp
             this.historialMedico = new List<Expediente>();
         }
 
-        // Propiedades
         public string IdPaciente  => idPaciente;
         public string Seguro
         {
@@ -24,7 +23,7 @@ namespace ClinicaApp
         }
         public List<Expediente> HistorialMedico => historialMedico;
 
-        // Polimorfismo: implementación propia de MostrarInfo
+
         public override void MostrarInfo()
         {
             Console.WriteLine("===== PACIENTE =====");
@@ -37,7 +36,6 @@ namespace ClinicaApp
             Console.WriteLine("====================");
         }
 
-        // Agrega un expediente al historial del paciente
         public void AgregarExpediente(Expediente expediente)
         {
             if (expediente == null)
@@ -47,7 +45,7 @@ namespace ClinicaApp
             Console.WriteLine($"Expediente {expediente.IdExpediente} agregado al paciente {nombre}.");
         }
 
-        // Muestra todo el historial médico
+
         public void VerHistorial()
         {
             if (historialMedico.Count == 0)

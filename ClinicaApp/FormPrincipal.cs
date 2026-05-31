@@ -11,13 +11,12 @@ namespace ClinicaApp
 {
     public partial class FormPrincipal : Form
     {
-        // ✅ Estas 4 líneas son las que faltaban
+        
         public static List<Paciente> listaPacientes = new List<Paciente>();
         public static List<Doctor> listaDoctores = new List<Doctor>();
         public static List<Cita> listaCitas = new List<Cita>();
         public static int totalCitas = 0;
 
-        // ✅ Ruta segura en Documentos del usuario
         public static string rutaBase = Path.Combine(
             Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),
             "ClinicaSanCarlos");

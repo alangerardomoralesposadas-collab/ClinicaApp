@@ -1,6 +1,6 @@
 namespace ClinicaApp
 {
-    // Doctor hereda de Persona y tiene su propia agenda de citas
+
     public class Doctor : Persona
     {
         private string especialidad;
@@ -15,7 +15,7 @@ namespace ClinicaApp
             this.citasAsignadas    = new List<Cita>();
         }
 
-        // Propiedades
+
         public string Especialidad
         {
             get { return especialidad; }
@@ -24,7 +24,7 @@ namespace ClinicaApp
         public string CedulaProfesional => cedulaProfesional;
         public List<Cita> CitasAsignadas => citasAsignadas;
 
-        // Polimorfismo: implementación propia de MostrarInfo
+
         public override void MostrarInfo()
         {
             Console.WriteLine("===== DOCTOR =====");
@@ -35,14 +35,14 @@ namespace ClinicaApp
             Console.WriteLine("==================");
         }
 
-        // Agrega una cita a la agenda del doctor
+
         public override void Agendar(Cita cita)
         {
             citasAsignadas.Add(cita);
             Console.WriteLine($"Dr. {nombre}: cita {cita.IdCita} añadida a su agenda.");
         }
 
-        // Muestra la agenda del doctor
+
         public void VerAgenda()
         {
             if (citasAsignadas.Count == 0)

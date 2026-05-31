@@ -1,6 +1,6 @@
 namespace ClinicaApp
 {
-    // Representa una cita médica entre un paciente y un doctor
+
     public class Cita
     {
         private string idCita;
@@ -25,7 +25,7 @@ namespace ClinicaApp
             this.estado    = EstadoCita.Pendiente;
         }
 
-        // Propiedades de solo lectura
+   
         public string    IdCita    => idCita;
         public DateTime  FechaHora => fechaHora;
         public string    Motivo    => motivo;
@@ -33,7 +33,7 @@ namespace ClinicaApp
         public Paciente  Paciente  => paciente;
         public Doctor    Doctor    => doctor;
 
-        // Cambia el estado de la cita
+  
         public void Confirmar()
         {
             if (estado != EstadoCita.Pendiente)
@@ -56,7 +56,7 @@ namespace ClinicaApp
             Console.WriteLine($"Cita {idCita} marcada como completada.");
         }
 
-        // Muestra la información de la cita en consola
+
         public void MostrarInfo()
         {
             Console.WriteLine($"ID      : {idCita}");

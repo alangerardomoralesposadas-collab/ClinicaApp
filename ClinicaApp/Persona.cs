@@ -1,14 +1,14 @@
 namespace ClinicaApp
 {
-    // Clase base abstracta — nadie puede instanciar "Persona" directamente
+
     public abstract class Persona : IAgendable, IReportable
     {
-        // Encapsulamiento: atributos protegidos, accesibles solo en clases hijas
+
         protected string nombre;
         protected string curp;
         protected int edad;
 
-        // Constructor
+
         protected Persona(string nombre, string curp, int edad)
         {
             this.nombre = nombre;
@@ -16,7 +16,7 @@ namespace ClinicaApp
             this.edad   = edad;
         }
 
-        // Propiedades públicas (getters y setters)
+
         public string Nombre
         {
             get { return nombre; }
@@ -45,10 +45,10 @@ namespace ClinicaApp
             }
         }
 
-        // Método abstracto: cada subclase DEBE implementarlo (polimorfismo)
+
         public abstract void MostrarInfo();
 
-        // Implementación de IAgendable — las subclases pueden sobreescribir
+
         public virtual void Agendar(Cita cita)
         {
             Console.WriteLine($"{nombre} agendó la cita: {cita.IdCita}");
@@ -59,7 +59,7 @@ namespace ClinicaApp
             Console.WriteLine($"{nombre} canceló la cita: {idCita}");
         }
 
-        // Implementación de IReportable
+
         public virtual string GenerarReporte()
         {
             return $"Persona: {nombre} | CURP: {curp} | Edad: {edad}";
@@ -67,7 +67,7 @@ namespace ClinicaApp
 
         public virtual void ExportarDatos(string rutaArchivo)
         {
-            // TODO: implementar exportación
+
             Console.WriteLine($"Exportando datos de {nombre} a {rutaArchivo}...");
         }
     }
