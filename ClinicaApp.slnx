@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ClinicaApp/ClinicaApp.csproj" />
+  <Project Path="ClinicaAppSetup/ClinicaAppSetup.vdproj" Type="Installer">
+    <Build />
+  </Project>
+</Solution>
